@@ -1,4 +1,5 @@
 import { Component, signal } from '@angular/core';
+import { DynamicForm } from "dynamic-form";
 
 @Component({
   selector: 'app-root',
