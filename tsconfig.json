@@ -3,6 +3,14 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "paths": {
+      "dynamic-control": [
+        "./dist/dynamic-control"
+      ],
+      "dynamic-form": [
+        "./dist/dynamic-form"
+      ]
+    },
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
@@ -29,6 +37,18 @@
     },
     {
       "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/dynamic-form/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/dynamic-form/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/dynamic-control/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/dynamic-control/tsconfig.spec.json"
     }
   ]
 }

@@ -3,15 +3,20 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
-
+//import { DynamicForm } from "dynamic-form";
+import {  DynamicControlModule} from "dynamic-control";
 @NgModule({
   declarations: [
-    App
+    App,
+      
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    DynamicControlModule
+    
   ],
+  exports:[ ],
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideZonelessChangeDetection()
